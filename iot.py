@@ -29,6 +29,7 @@ region = st.sidebar.selectbox("Select Region", ["All"] + sorted(df["Region"].uni
 
 if region != "All":
     df = df[df["Region"] == region]
+print(df.columns.tolist())
 
 st.subheader(" Household Energy Consumption Overview")
 st.write(df.head())
